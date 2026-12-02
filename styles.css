@@ -355,3 +355,87 @@ p { text-wrap: pretty; }
 .legal p + p { margin-top: 14px; }
 .legal a { text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .legal__date { color: var(--muted); font-size: var(--step-small); }
+
+/* ---------- Game pages ---------- */
+.game h3 a { text-decoration: none; }
+.game h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; text-decoration-color: var(--coral); }
+.gp__series { font-weight: 700; margin-top: 20px; }
+.gp__hero .hero__grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); }
+.gp__series a { text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.gp__hero h1 { font-size: clamp(2.125rem, 1rem + 4vw, 4.375rem); line-height: 0.98; }
+.gp__hero .hero__sub { margin-top: 18px; font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; max-width: 22ch; }
+.gp__art .hero__cover { left: 22%; top: 6%; width: 58%; }
+.gp__st1 { left: -4%; bottom: 0; width: 46%; }
+.gp__st2 { right: 0; bottom: 6%; width: 26%; }
+.gp__cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.gp__prose { margin-top: 22px; max-width: 60ch; }
+.gp__prose p + p { margin-top: 16px; }
+.facts { background: var(--yellow); border-radius: var(--r-card); padding: clamp(20px, 2.6vw, 34px); margin: 0; display: grid; gap: 16px; rotate: 1.5deg; }
+.facts dt { font-size: var(--step-small); font-weight: 700; }
+.facts dd { margin: 2px 0 0; font-family: var(--display); font-weight: 800; font-size: var(--step-lead); letter-spacing: -0.02em; line-height: 1.15; }
+.plays { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 22px); }
+.plays li { background: var(--pc); border-radius: var(--r-card); padding: 24px 22px 26px; }
+.plays h3 { font-size: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem); }
+.plays p { margin-top: 10px; }
+.gp__kit { background: var(--peach); }
+.gp__kit .dots { background: var(--white); border-radius: var(--r-card); padding: clamp(20px, 2.6vw, 34px); }
+.gp__prev { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 22px); margin-top: clamp(36px, 5vw, 64px); }
+.gp__prev figure { background: var(--white); border-radius: var(--r-card); padding: 12px 12px 16px; }
+.gp__prev figure:nth-child(odd) { rotate: -1.2deg; }
+.gp__prev figure:nth-child(even) { rotate: 1deg; }
+.gp__prev img { width: 100%; border-radius: 14px; }
+.gp__prev figcaption, .gp__wide figcaption { margin-top: 12px; font-weight: 700; font-size: var(--step-small); padding-inline: 6px; }
+.gp__wide { margin-top: clamp(28px, 4vw, 48px); }
+.gp__wide img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; object-position: 50% 42%; border-radius: var(--r-card); border: 10px solid var(--white); }
+.kinds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 22px); margin-top: 112px; }
+.kind { position: relative; background: var(--kc); border-radius: var(--r-card); padding: 64px 22px 26px; }
+.kind__st { width: 46%; left: 14px; top: 0; transform: translateY(-58%); }
+.kind--plain { padding-top: 26px; }
+.kinds:not(:has(.kind__st)) { margin-top: 44px; }
+.kind__el:empty { display: none; }
+.kind__el { font-weight: 700; font-size: var(--step-small); margin-top: 4px; }
+.kind ul { margin-top: 16px; display: grid; gap: 6px; }
+.gp__buy .gp__cols { align-items: center; }
+.gp__buybtns { display: flex; flex-wrap: wrap; gap: 12px; }
+.gp__buybtns .btn { flex: 1 1 auto; }
+.gp__more .tiles { padding-top: 0; row-gap: 20px; }
+@media (max-width: 1080px) { .plays { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 72px; } }
+@media (max-width: 900px) { .gp__hero .hero__grid { grid-template-columns: 1fr; } }
+@media (max-width: 720px) {
+  .gp__cols { grid-template-columns: 1fr; }
+  .plays, .gp__prev { grid-template-columns: 1fr; }
+  .facts { rotate: 0deg; }
+  .gp__wide img { aspect-ratio: 4 / 3; border-width: 6px; }
+  .kinds { margin-top: 84px; }
+  .gp__hero .nav .btn { display: none; }
+  .gp__hero .nav { padding: 14px 18px; }
+  .kind { padding: 52px 16px 20px; }
+}
+
+/* ---------- Guide ---------- */
+.gp__art .guide__pic { left: 6%; top: 24%; width: 88%; rotate: -4deg; }
+.guide__st3 { left: 0; top: 8%; width: 26%; rotate: -8deg; }
+.plays--links { margin-top: 36px; }
+.plays--links a { font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.gp__ways .lead { max-width: 44ch; }
+.faq { margin-top: 32px; display: grid; gap: 8px; max-width: 52rem; }
+.faq details { background: var(--cream); border-radius: 20px; }
+.faq summary { cursor: pointer; list-style: none; padding: 18px 22px; font-family: var(--display); font-weight: 800; font-size: var(--step-lead); letter-spacing: -0.02em; line-height: 1.2; display: flex; justify-content: space-between; gap: 16px; transition: background-color 180ms ease; border-radius: 20px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; transition: transform 240ms var(--ease-out); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq summary:hover { background: var(--peach); }
+.faq p { padding: 0 22px 20px; max-width: 60ch; }
+
+/* One-off tiles: cover and title open the game page, the link below goes to Etsy */
+.tile__cover { display: block; }
+.tile b a { text-decoration: none; }
+.tile b a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; text-decoration-color: var(--coral); }
+.tile__buy { margin-top: auto; padding: 8px 6px 0; font-weight: 700; font-size: var(--step-small); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* A sample page of the gamebook */
+.gp__inside .gp__cols { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); align-items: center; }
+.gp__pagecap { margin-top: 18px; font-weight: 700; }
+.gp__page { justify-self: center; max-width: 560px; width: 100%; rotate: 1.5deg; }
+.gp__page img { width: 100%; border-radius: 14px; border: 10px solid var(--white); }
+@media (max-width: 720px) { .gp__inside .gp__cols { grid-template-columns: 1fr; } .gp__page { rotate: 0deg; } .gp__page img { border-width: 6px; } }
