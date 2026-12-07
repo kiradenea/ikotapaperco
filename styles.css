@@ -216,6 +216,10 @@ p { text-wrap: pretty; }
 .willow__pic > img:first-child { width: 100%; border-radius: var(--r-card); border: 10px solid var(--white); rotate: -2deg; }
 .willow__st { width: 62%; right: -8%; bottom: -16%; rotate: 6deg; }
 
+/* ---------- Larkshire ---------- */
+.lark { background: var(--pink-soft); }
+.lark .tile { background: var(--white); }
+
 /* ---------- One-offs ---------- */
 .oneoff .head { position: relative; padding-right: 22%; }
 .oneoff__st { width: clamp(110px, 14vw, 200px); right: 4%; bottom: -26px; rotate: 6deg; }
