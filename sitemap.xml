@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ikotapaperco.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ikotapaperco.com/legal.html</loc>
@@ -151,5 +151,25 @@
   <url>
     <loc>https://ikotapaperco.com/games/loves-me-loves-me-not.html</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://ikotapaperco.com/games/the-chocolatier-of-bellamy-lane.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ikotapaperco.com/games/a-season-at-larkspur-hall.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ikotapaperco.com/games/the-ghost-of-primrose-cottage.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ikotapaperco.com/games/murder-at-the-marmalade-fair.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ikotapaperco.com/games/first-term-at-hollowmere-college.html</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>
